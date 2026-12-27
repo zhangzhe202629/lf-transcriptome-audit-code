@@ -75,12 +75,12 @@ FILES = [
 
 # Shipped derived inputs (not downloaded): local path -> (size, SHA-256) for the v6 release
 DERIVED_SHA = {
-    'data/GSE113212_probe_ids.txt': (512822, '1e2a12b757790ad211b569e6bce94ce654c0e71d090719428df6b5532ee6564c'),
-    'data/GPL17077_annot.tsv': (3204244, '6449c00a713038169dc5fc651c9a34766516059ce8c70be0b345dd1b46e4a5c6'),
+    'data/GSE113212_probe_ids.txt': (477033, '8ed9c51cd4242335c17a4312a5ee5e9c1d0ba51a4feed5d1c7b4d4808d0433dc'),
+    'data/GPL17077_annot.tsv': (3153504, '865bd46b83ebff5a649563d4355501aef75548133b616c6a2858648f186d9cff'),
     'data/bm_q1_symbols.tsv': (1789365, '86fb3e05dbacf0ad6bfae7a1dac48d572ad623665e09463d21b75bc2aacdf9f2'),
     'data/bm_q2_rabbit.tsv': (2560491, '1df84be2445d9d5b6ca6a4ecbab6ffe36c781722f77544736922d89cb499e572'),
     'data/bm_q3_rabbit_symbols.tsv': (1184334, '198f8d4754d34c7231a047e7e6beeca1f93d45089e435203cb1c9b73def6c27f'),
-    'data/GSE205215_Control_vs_ISC.csv': (3648023, 'a38b29600dcf22a15f67900110ffa7ced598f188bc01ca3d75f12d8ae6d7da41'),
+    'data/GSE205215_Control_vs_ISC.csv': (3624614, '1ab3cc2ebcb9fb9bb02a52908dc377746e112042817d7d06f53d71f77c10243b'),
 }
 DERIVED = list(DERIVED_SHA)
 

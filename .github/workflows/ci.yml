@@ -69,7 +69,7 @@ jobs:
         with:
           r-version: "4.2.3"
       - name: Install renv 1.0.7
-        run: Rscript -e "install.packages('renv', repos = 'https://cloud.r-project.org'); stopifnot(packageVersion('renv') == '1.0.7')"
+        run: Rscript -e "install.packages('https://cran.r-project.org/bin/windows/contrib/4.2/renv_1.0.7.zip', repos = NULL, type = 'win.binary'); stopifnot(packageVersion('renv') == '1.0.7')"
       - name: Restore environment/renv.lock into an empty library and verify 54 versions
         run: Rscript environment/validate_renv_lock.R environment/renv.lock
       - name: Upload Windows audit outputs
@@ -94,7 +94,7 @@ jobs:
           r-version: "4.2.3"
           use-public-rspm: true
       - name: Install renv 1.0.7
-        run: Rscript -e 'install.packages("renv", repos = "https://cloud.r-project.org"); stopifnot(packageVersion("renv") == "1.0.7")'
+        run: Rscript -e 'install.packages("https://cran.r-project.org/src/contrib/Archive/renv/renv_1.0.7.tar.gz", repos = NULL, type = "source"); stopifnot(packageVersion("renv") == "1.0.7")'
       - name: Restore renv.lock into an empty library and verify every recorded version
         env:
           RENV_REPOS_CRAN: https://packagemanager.posit.co/cran/latest
@@ -116,7 +116,7 @@ jobs:
       - name: Install system libraries needed to build Bioconductor sources
         run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev libpng-dev libtiff5-dev libjpeg-dev gfortran
       - name: Install renv 1.0.7
-        run: Rscript -e 'install.packages("renv", repos = "https://cloud.r-project.org"); stopifnot(packageVersion("renv") == "1.0.7")'
+        run: Rscript -e 'install.packages("https://cran.r-project.org/src/contrib/Archive/renv/renv_1.0.7.tar.gz", repos = NULL, type = "source"); stopifnot(packageVersion("renv") == "1.0.7")'
       - name: Restore environment/renv.lock into .renv/lib (no conda packages used)
         env:
           RENV_REPOS_CRAN: https://packagemanager.posit.co/cran/latest

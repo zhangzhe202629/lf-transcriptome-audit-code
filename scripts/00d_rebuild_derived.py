@@ -5,8 +5,9 @@ Two of the six shipped derived inputs can be rebuilt from downloaded primary GEO
 checked here (run when the corresponding primary file is present; skipped otherwise):
 
   data/GSE113212_probe_ids.txt
-      Probe column of the GSE113212 series matrix (CRLF line endings). Rebuilt byte-for-byte from
-      data/GSE113212_series_matrix.txt.gz and checked against the pinned SHA-256 -> exit 1 on mismatch.
+      Probe column of the GSE113212 series matrix (LF line endings, enforced by .gitattributes).
+      Rebuilt byte-for-byte from data/GSE113212_series_matrix.txt.gz and checked against the
+      pinned SHA-256 -> exit 1 on mismatch.
   data/GSE205215_Control_vs_ISC.csv
       Subset of the deposited GSE205215 workbook (sheet diff_Control_ISC.txt): Geneid, Length,
       log2FC = "log2 fold change", p = p.value, q = q.value, rank, estimatedDEG, C1-C3 = Control1-3,
@@ -58,7 +59,7 @@ def rebuild_probe_ids():
         if not l.strip() or l.startswith('"ID_REF"'):
             continue
         ids.append(l.split('\t')[0].strip('"'))
-    raw = ('\r\n'.join(ids) + '\r\n').encode('utf-8')
+    raw = ('\n'.join(ids) + '\n').encode('utf-8')
     got = sha256_bytes(raw)
     ref = open(tgt, 'rb').read()
     if got != sha256_bytes(ref):
