@@ -281,8 +281,9 @@ column refers to the file names in `scripts/`).
 All inputs are public NCBI GEO / SRA records (GSE113212, GSE205215, GSE204798, GSE206560,
 GSE271018, GSE267819, GSE274589, GSE289693, GSE289694, GSE294458) and Ensembl BioMart exports.
 Code: MIT licence (`LICENSE`); tables and text: CC BY 4.0. Citation metadata:
-`CITATION.cff`. Archive DOI: to be inserted by the corresponding author on Zenodo deposit
-(placeholder `10.5281/zenodo.XXXXXXX` in `.zenodo.json`, `CITATION.cff` and the manuscript).
+`CITATION.cff`. The frozen snapshot is archived on Zenodo with DOI
+[10.5281/zenodo.25686921](https://doi.org/10.5281/zenodo.25686921), referenced consistently
+in `.zenodo.json`, `CITATION.cff` and the manuscript.
 
 ## 9. Tests and continuous integration
 ```

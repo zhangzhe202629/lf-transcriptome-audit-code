@@ -223,8 +223,8 @@ def build(out_path):
          "manuscript DOCX; final Word styling and the PDF export are a separate manual Word finalisation step described in "
          "the README. scripts/00b_download_inputs.py fetches the large raw GEO files and verifies their SHA-256 digests; "
          "scripts/08c_finalize_supplementary.py recomputes the package MANIFEST and SHA-256 checksums after that step. "
-         "Table S9 maps each number or claim to its source file and script step. The repository DOI is inserted by the "
-         "corresponding author at submission.")
+         "Table S9 maps each number or claim to its source file and script step. The frozen repository is archived on Zenodo at "
+         "https://doi.org/10.5281/zenodo.25686921.")
     doc.save(out_path)
     return out_path
 

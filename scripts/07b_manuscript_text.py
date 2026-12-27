@@ -191,7 +191,7 @@ def build(n):
         "All metadata extracts, per-gene results, sensitivity outputs, orthology tables and figure source data are provided "
         "as Supplementary Files (Tables S1\u2013S9). Analysis code, a README (download instructions, input file placement, "
         "software environment, run order, expected run time and memory) and a per-number mapping to scripts and outputs "
-        "(Supplementary Table S9) are available at [repository DOI to be inserted before submission]. GEO metadata and series "
+        "(Supplementary Table S9) are available at the Zenodo archive https://doi.org/10.5281/zenodo.25686921. GEO metadata and series "
         "matrices were retrieved on 26 December 2026, and the search was repeated on 27 December 2026, returning the same "
         "ten records [11]."
     )
@@ -487,8 +487,7 @@ def build(n):
         "required.",
         "Data and code availability: GEO accessions are listed in Table 1. Derived tables, per-gene results, orthology "
         "mapping and source data are provided as Supplementary Files; analysis code, a README, environment files and "
-        "checksums are provided as a versioned repository snapshot (repository DOI to be inserted by the corresponding "
-        "author at submission).",
+        "checksums are provided as a versioned repository snapshot archived on Zenodo (https://doi.org/10.5281/zenodo.25686921).",
         "Acknowledgements: [To be completed by the authors before submission.]",
         "Use of generative AI: [To be completed by the authors before submission, following the target journal's policy.]",
         "Preprint, preregistration and earlier versions: [To be completed by the authors before submission.]",
