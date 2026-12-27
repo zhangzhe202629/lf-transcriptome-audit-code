@@ -1,0 +1,50 @@
+[
+ {
+  "acc": "SRX24603098",
+  "title": "GSM8279258: LFH3, replicated 3, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "Ligamentum Flavum",
+   "tissue": "Ligamentum Flavum",
+   "Sex": "female",
+   "age": "67 years old",
+   "diagnosis": "LSCS L3/4, 4/5",
+   "maximum thickness": "6.77mm",
+   "lscs grade": "C",
+   "obesity": "24.9",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX24603097",
+  "title": "GSM8279257: LFH2, replicated 2, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "Ligamentum Flavum",
+   "tissue": "Ligamentum Flavum",
+   "Sex": "female",
+   "age": "63 years old",
+   "diagnosis": "LSCS L3/4",
+   "maximum thickness": "5.11mm",
+   "lscs grade": "B",
+   "obesity": "23.9",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX24603096",
+  "title": "GSM8279256: LFH1, replicated 1, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "Ligamentum Flavum",
+   "tissue": "Ligamentum Flavum",
+   "Sex": "female",
+   "age": "65 years old",
+   "diagnosis": "LSCS L4/5, L5/S1",
+   "maximum thickness": "4.20mm",
+   "lscs grade": "B",
+   "obesity": "26.3",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ }
+]

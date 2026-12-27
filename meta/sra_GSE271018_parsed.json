@@ -1,0 +1,110 @@
+[
+ {
+  "acc": "SRX25142935",
+  "title": "GSM8367266: DSS6, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142934",
+  "title": "GSM8367265: DSS5, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142933",
+  "title": "GSM8367264: DSS4, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142932",
+  "title": "GSM8367263: DSS3, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142931",
+  "title": "GSM8367262: DSS2, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142930",
+  "title": "GSM8367258: HC1, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "traumatic ligament",
+   "tissue": "traumatic ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142929",
+  "title": "GSM8367261: DSS1, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "degenerative ligament",
+   "tissue": "degenerative ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142928",
+  "title": "GSM8367260: HC3, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "traumatic ligament",
+   "tissue": "traumatic ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX25142927",
+  "title": "GSM8367259: HC2, scRNAseq; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "traumatic ligament",
+   "tissue": "traumatic ligament",
+   "cell type": "Primary ligament cell",
+   "treatment": "Surgery",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ }
+]

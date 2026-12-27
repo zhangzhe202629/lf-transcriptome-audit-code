@@ -1,0 +1,288 @@
+[
+ {
+  "acc": "SRX27692977",
+  "title": "GSM8796647: MUS06-P12; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692976",
+  "title": "GSM8796646: MUS06-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692975",
+  "title": "GSM8796645: MUS06-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692974",
+  "title": "GSM8796644: MUS06-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692973",
+  "title": "GSM8796643: MUS05-P12; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692972",
+  "title": "GSM8796642: MUS05-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692971",
+  "title": "GSM8796641: MUS05-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692970",
+  "title": "GSM8796640: MUS05-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692969",
+  "title": "GSM8796639: MUS04-P12; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692968",
+  "title": "GSM8796638: MUS04-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692967",
+  "title": "GSM8796637: MUS04-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692966",
+  "title": "GSM8796636: MUS04-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692965",
+  "title": "GSM8796635: MUS04-P08; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692964",
+  "title": "GSM8796634: MUS03-P12; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692963",
+  "title": "GSM8796633: MUS03-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692962",
+  "title": "GSM8796632: MUS03-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692961",
+  "title": "GSM8796631: MUS03-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692960",
+  "title": "GSM8796630: MUS02-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692959",
+  "title": "GSM8796629: MUS02-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692958",
+  "title": "GSM8796628: MUS02-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692957",
+  "title": "GSM8796627: MUS02-P08; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692956",
+  "title": "GSM8796626: MUS01-P12; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692955",
+  "title": "GSM8796625: MUS01-P11; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692954",
+  "title": "GSM8796624: MUS01-P10; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692953",
+  "title": "GSM8796623: MUS01-P09; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX27692952",
+  "title": "GSM8796622: MUS01-P08; Mus musculus; OTHER",
+  "attrs": {
+   "source_name": "Achilles tendon",
+   "tissue": "Achilles tendon",
+   "cell type": "sorted cells",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ }
+]

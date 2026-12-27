@@ -1,0 +1,651 @@
+{
+ "GSE204798": {},
+ "GSE205215": {
+  "!Sample_title": [
+   [
+    "Cotrol1",
+    "Cotrol2",
+    "Control3",
+    "Fused1",
+    "Fused2",
+    "Fused3",
+    "ISC1",
+    "ISC2",
+    "ISC3"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM6208712",
+    "GSM6208713",
+    "GSM6208714",
+    "GSM6208715",
+    "GSM6208716",
+    "GSM6208717",
+    "GSM6208718",
+    "GSM6208719",
+    "GSM6208720"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus",
+    "Oryctolagus cuniculus"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum"
+   ],
+   [
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit",
+    "strain: New Zealand white rabbit"
+   ],
+   [
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old",
+    "age: 70 weeks old"
+   ],
+   [
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male",
+    "Sex: Male"
+   ],
+   [
+    "treatment: Sham operation",
+    "treatment: Sham operation",
+    "treatment: Sham operation",
+    "treatment: Fused",
+    "treatment: Fused",
+    "treatment: Fused",
+    "treatment: ISC load",
+    "treatment: ISC load",
+    "treatment: ISC load"
+   ]
+  ],
+  "!Sample_treatment_protocol_ch1": [
+   [
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation.",
+    "Eighteen-week-old male rabbits underwwent resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation."
+   ]
+  ]
+ },
+ "GSE206560": {
+  "!Sample_title": [
+   [
+    "ligamentum flavum ,non ossified IP,rep 1",
+    "ligamentum flavum ,non ossified IP,rep 2",
+    "ligamentum flavum ,non ossified IP,rep 3",
+    "ligamentum flavum , ossified IP,rep 1",
+    "ligamentum flavum , ossified IP,rep 2",
+    "ligamentum flavum , ossified IP,rep 3",
+    "ligamentum flavum ,non ossified ,rep 1",
+    "ligamentum flavum ,non ossified ,rep 2",
+    "ligamentum flavum ,non ossified ,rep 3",
+    "ligamentum flavum , ossified ,rep 1",
+    "ligamentum flavum , ossified ,rep 2",
+    "ligamentum flavum , ossified ,rep 3"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM6256879",
+    "GSM6256880",
+    "GSM6256881",
+    "GSM6256882",
+    "GSM6256883",
+    "GSM6256884",
+    "GSM6256885",
+    "GSM6256886",
+    "GSM6256887",
+    "GSM6256888",
+    "GSM6256889",
+    "GSM6256890"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum",
+    "ligamentum flavum"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum",
+    "tissue: ligamentum flavum"
+   ],
+   [
+    "antibody: m6A",
+    "antibody: m6A",
+    "antibody: m6A",
+    "antibody: m6A",
+    "antibody: m6A",
+    "antibody: m6A",
+    "antibody: none",
+    "antibody: none",
+    "antibody: none",
+    "antibody: none",
+    "antibody: none",
+    "antibody: none"
+   ]
+  ]
+ },
+ "GSE267819": {
+  "!Sample_title": [
+   [
+    "LFH1, replicated 1, scRNAseq",
+    "LFH2, replicated 2, scRNAseq",
+    "LFH3, replicated 3, scRNAseq"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM8279256",
+    "GSM8279257",
+    "GSM8279258"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "Ligamentum Flavum",
+    "Ligamentum Flavum",
+    "Ligamentum Flavum"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: Ligamentum Flavum",
+    "tissue: Ligamentum Flavum",
+    "tissue: Ligamentum Flavum"
+   ],
+   [
+    "Sex: Female",
+    "Sex: Female",
+    "Sex: Female"
+   ],
+   [
+    "age: 65 years old",
+    "age: 63 years old",
+    "age: 67 years old"
+   ],
+   [
+    "diagnosis: LSCS L4/5, L5/S1",
+    "diagnosis: LSCS L3/4",
+    "diagnosis: LSCS L3/4, 4/5"
+   ],
+   [
+    "maximum thickness: 4.20mm",
+    "maximum thickness: 5.11mm",
+    "maximum thickness: 6.77mm"
+   ],
+   [
+    "lscs grade: B",
+    "lscs grade: B",
+    "lscs grade: C"
+   ],
+   [
+    "obesity: 26.3",
+    "obesity: 23.9",
+    "obesity: 24.9"
+   ]
+  ]
+ },
+ "GSE271018": {
+  "!Sample_title": [
+   [
+    "HC1, scRNAseq",
+    "HC2, scRNAseq",
+    "HC3, scRNAseq",
+    "DSS1, scRNAseq",
+    "DSS2, scRNAseq",
+    "DSS3, scRNAseq",
+    "DSS4, scRNAseq",
+    "DSS5, scRNAseq",
+    "DSS6, scRNAseq"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM8367258",
+    "GSM8367259",
+    "GSM8367260",
+    "GSM8367261",
+    "GSM8367262",
+    "GSM8367263",
+    "GSM8367264",
+    "GSM8367265",
+    "GSM8367266"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "traumatic ligament",
+    "traumatic ligament",
+    "traumatic ligament",
+    "degenerative ligament",
+    "degenerative ligament",
+    "degenerative ligament",
+    "degenerative ligament",
+    "degenerative ligament",
+    "degenerative ligament"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: traumatic ligament",
+    "tissue: traumatic ligament",
+    "tissue: traumatic ligament",
+    "tissue: degenerative ligament",
+    "tissue: degenerative ligament",
+    "tissue: degenerative ligament",
+    "tissue: degenerative ligament",
+    "tissue: degenerative ligament",
+    "tissue: degenerative ligament"
+   ],
+   [
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell",
+    "cell type: Primary ligament cell"
+   ],
+   [
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery",
+    "treatment: Surgery"
+   ]
+  ]
+ },
+ "GSE274589": {
+  "!Sample_title": [
+   [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM8453278",
+    "GSM8453279",
+    "GSM8453280",
+    "GSM8453281",
+    "GSM8453282",
+    "GSM8453283"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum",
+    "Ligamentum flavum"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens",
+    "Homo sapiens"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum"
+   ]
+  ]
+ },
+ "GSE289693": {
+  "!Sample_title": [
+   [
+    "MUS01-P08",
+    "MUS01-P09",
+    "MUS01-P10",
+    "MUS01-P11",
+    "MUS01-P12",
+    "MUS02-P08",
+    "MUS02-P09",
+    "MUS02-P10",
+    "MUS02-P11",
+    "MUS03-P09",
+    "MUS03-P10",
+    "MUS03-P11",
+    "MUS03-P12",
+    "MUS04-P08",
+    "MUS04-P09",
+    "MUS04-P10",
+    "MUS04-P11",
+    "MUS04-P12",
+    "MUS05-P09",
+    "MUS05-P10",
+    "MUS05-P11",
+    "MUS05-P12",
+    "MUS06-P09",
+    "MUS06-P10",
+    "MUS06-P11",
+    "MUS06-P12"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM8796622",
+    "GSM8796623",
+    "GSM8796624",
+    "GSM8796625",
+    "GSM8796626",
+    "GSM8796627",
+    "GSM8796628",
+    "GSM8796629",
+    "GSM8796630",
+    "GSM8796631",
+    "GSM8796632",
+    "GSM8796633",
+    "GSM8796634",
+    "GSM8796635",
+    "GSM8796636",
+    "GSM8796637",
+    "GSM8796638",
+    "GSM8796639",
+    "GSM8796640",
+    "GSM8796641",
+    "GSM8796642",
+    "GSM8796643",
+    "GSM8796644",
+    "GSM8796645",
+    "GSM8796646",
+    "GSM8796647"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon",
+    "Achilles tendon"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus",
+    "Mus musculus"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon",
+    "tissue: Achilles tendon"
+   ],
+   [
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells",
+    "cell type: sorted cells"
+   ]
+  ]
+ },
+ "GSE294458": {
+  "!Sample_title": [
+   [
+    "LSS",
+    "LDH"
+   ]
+  ],
+  "!Sample_geo_accession": [
+   [
+    "GSM8906515",
+    "GSM8906516"
+   ]
+  ],
+  "!Sample_source_name_ch1": [
+   [
+    "Ligamentum flavum",
+    "Ligamentum flavum"
+   ]
+  ],
+  "!Sample_organism_ch1": [
+   [
+    "Homo sapiens",
+    "Homo sapiens"
+   ]
+  ],
+  "!Sample_characteristics_ch1": [
+   [
+    "tissue: Ligamentum flavum",
+    "tissue: Ligamentum flavum"
+   ],
+   [
+    "cell line: primary cell",
+    "cell line: primary cell"
+   ],
+   [
+    "cell type: fibroblast",
+    "cell type: fibroblast"
+   ]
+  ]
+ }
+}

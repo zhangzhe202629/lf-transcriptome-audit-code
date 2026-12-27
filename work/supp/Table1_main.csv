@@ -1,0 +1,10 @@
+﻿Series,Species / material,GEO entries,Groups,Age / sex,Donor-level test
+GSE113212,"human, LF bulk (GPL17077)",8 arrays,4 LDH vs 4 LSS,19–24 vs 75–83 y; all male,limited: 4 vs 4 at donor level
+GSE271018,"human, spinal ligament/tissue scRNA",9 libraries,3 trauma vs 6 degenerative,"per [5,9]: 51–57 vs 49–74 y; unequal sex",limited: pseudobulk 3 vs 6
+GSE267819,"human, LF scRNA",3 libraries,3 LFH; no control,63–67 y; all female,no
+GSE294458,"human, LF L4/5 scRNA",2 libraries,1 LSS vs 1 LDH,not reported,no
+GSE274589,"human, cultured LF cells RNA-seq",6 libraries,Gli1-overexpression vs control (title differs),not applicable,no; QC-limited in vitro experiment
+GSE205215,"rabbit, LF long-term load",9 libraries,3 sham / 3 fused / 3 ISC,70 weeks; all male,limited: 3 vs 3 libraries; animal pairing not documented
+GSE204798,"rabbit, LF short-term load array",4 arrays,"reported ISC, fused and two controls",34 weeks; all male,no; animal IDs and repeated structure not documented
+GSE206560,"human, LF m6A-circRNA IP/input",12 libraries,ossified vs non-ossified; IP and input per replicate,not reported,no; adjacent phenotype and paired fractions
+GSE289694,human/mouse sorted tendon-ligament RNA-seq,57 libraries,mixed stem-cell/tenocyte experiments,not a single disease cohort,no; experimental cell-population resource

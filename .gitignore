@@ -1,0 +1,18 @@
+# Build outputs (manuscript and submission bundles are distributed separately)
+dist/
+
+# Local R environment restored from environment/renv.lock
+.renv/
+.Rhistory
+.RData
+Rplots.pdf
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Raw GEO downloads produced by scripts/00b_download_inputs.py
+# (small shipped snapshots in data/ remain tracked; large raw files are verified by SHA-256)
+data/GSM*.txt.gz
+data/GSE274589_RAW.tar
+data/GSE205215_tmm_Control_vs_ISC.xlsx

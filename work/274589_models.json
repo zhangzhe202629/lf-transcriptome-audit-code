@@ -1,0 +1,26 @@
+[
+  {
+    "model": "3v3_all_six",
+    "control": "T01,T02,T03",
+    "over": "T04,T05,T06",
+    "genes": 23328,
+    "nsig": 0,
+    "nup": 0,
+    "ndown": 0,
+    "minq": 0.99999286,
+    "medp": 0.73757813,
+    "limma": "3.54.2"
+  },
+  {
+    "model": "2v2_passing",
+    "control": "T01,T03",
+    "over": "T04,T05",
+    "genes": 23328,
+    "nsig": 0,
+    "nup": 0,
+    "ndown": 0,
+    "minq": 0.38757368,
+    "medp": 0.35963845,
+    "limma": "3.54.2"
+  }
+]

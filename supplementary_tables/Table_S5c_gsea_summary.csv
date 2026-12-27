@@ -1,0 +1,7 @@
+﻿item,value
+hallmark_genesets_used.csv MD5,84ca54921d52b4f68b4d3b124d83a8e4
+number of Hallmark sets reported,50
+sets with NES>0,30
+sets with NES<0,20
+sets with padj<0.05,24
+top-20 positive-NES sets with padj<0.05,18

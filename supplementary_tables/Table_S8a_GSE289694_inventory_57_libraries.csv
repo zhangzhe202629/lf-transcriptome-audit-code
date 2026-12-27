@@ -1,0 +1,58 @@
+﻿GSM,sample_label,species,source_name,tissue,cell_type,treatment,age,sex,SRA_spots
+GSM8796704,nor_128_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,normal_LF,,,44099327
+GSM8796703,nor_128_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,normal_LF,,,40742312
+GSM8796702,nor_125_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,normal_LF,,,40229278
+GSM8796701,nor_125_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,normal_LF,,,33183108
+GSM8796700,nor_123_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,normal_LF,,,39735033
+GSM8796699,nor_123_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,normal_LF,,,42409866
+GSM8796698,nor_121_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,normal_LF,,,40777180
+GSM8796697,nor_121_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,normal_LF,,,40743702
+GSM8796696,nor_120_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,normal_LF,,,40174020
+GSM8796695,nor_120_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,normal_LF,,,42568542
+GSM8796694,hyp_127_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,36038690
+GSM8796693,hyp_127_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,45124245
+GSM8796692,hyp_126_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,40822207
+GSM8796691,hyp_126_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,39598820
+GSM8796690,hyp_124_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,42674964
+GSM8796689,hyp_124_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,34937891
+GSM8796688,hyp_122_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,38767484
+GSM8796687,hyp_122_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,42019131
+GSM8796686,hyp_119_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,44687828
+GSM8796685,hyp_119_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,44470877
+GSM8796684,hyp_118_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,41659921
+GSM8796683,hyp_118_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,40281455
+GSM8796682,hyp_117_DP,human,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,36973964
+GSM8796681,hyp_117_73,human,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,41924405
+GSM8796680,S4TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,21979935
+GSM8796679,S4ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,23772259
+GSM8796678,S473T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,20207228
+GSM8796677,S3TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,24914641
+GSM8796676,S3ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,22513493
+GSM8796675,S373T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,21843875
+GSM8796674,S2TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,21237839
+GSM8796673,S2ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,25178447
+GSM8796672,S273T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,22630383
+GSM8796671,S1TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,26320554
+GSM8796670,S1ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,25312954
+GSM8796669,S173T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,27335531
+GSM8796668,H3TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,22949870
+GSM8796667,H3ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,22832049
+GSM8796666,H373T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,23322048
+GSM8796665,H2TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,20300515
+GSM8796664,H2ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,17812742
+GSM8796663,H273T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,22764145
+GSM8796662,H1TLSC,mouse,Ligamentum flavum,Ligamentum flavum,TLSC,hypertrophic_LF,,,22035974
+GSM8796661,H1ST,mouse,Ligamentum flavum,Ligamentum flavum,tenocyte 1,hypertrophic_LF,,,20316904
+GSM8796660,H173T,mouse,Ligamentum flavum,Ligamentum flavum,TLPC,hypertrophic_LF,,,24073956
+GSM8796659,TLSC_4,mouse,Achilles tendon,Achilles tendon,TLSC,untreated,,,26283338
+GSM8796658,TLSC_3,mouse,Achilles tendon,Achilles tendon,TLSC,untreated,,,27917174
+GSM8796657,TLSC_2,mouse,Achilles tendon,Achilles tendon,TLSC,untreated,,,26685705
+GSM8796656,TLSC_1,mouse,Achilles tendon,Achilles tendon,TLSC,untreated,,,29793912
+GSM8796655,ST_4,mouse,Achilles tendon,Achilles tendon,tenocyte 1,untreated,,,27932068
+GSM8796654,ST_3,mouse,Achilles tendon,Achilles tendon,tenocyte 1,untreated,,,29955068
+GSM8796653,ST_2,mouse,Achilles tendon,Achilles tendon,tenocyte 1,untreated,,,29602308
+GSM8796652,ST_1,mouse,Achilles tendon,Achilles tendon,tenocyte 1,untreated,,,29645140
+GSM8796651,73T_4,mouse,Achilles tendon,Achilles tendon,TLPC,untreated,,,26744493
+GSM8796650,73T_3,mouse,Achilles tendon,Achilles tendon,TLPC,untreated,,,25089659
+GSM8796649,73T_2,mouse,Achilles tendon,Achilles tendon,TLPC,untreated,,,26241773
+GSM8796648,73T_1,mouse,Achilles tendon,Achilles tendon,TLPC,untreated,,,25421186

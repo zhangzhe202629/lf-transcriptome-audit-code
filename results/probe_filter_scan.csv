@@ -1,0 +1,24 @@
+rule,threshold,mean_expr_threshold,probes_kept,genes,n_sig,n_up,n_down
+no detection filter,0,,35789,22231,100,70,30
+well_above_bg>=k,1,,29200,19032,268,147,121
+well_above_bg>=k,2,,26667,17626,436,258,178
+well_above_bg>=k,3,,25589,17077,484,287,197
+well_above_bg>=k,4,,24723,16616,527,309,218
+well_above_bg>=k,5,,23794,16166,531,310,221
+well_above_bg>=k,6,,22897,15693,589,345,244
+well_above_bg>=k,7,,21933,15182,557,330,227
+well_above_bg>=k,8,,20706,14531,610,362,248
+pos_and_signif>=k,1,,33973,21333,181,108,73
+pos_and_signif>=k,2,,32205,20396,255,141,114
+pos_and_signif>=k,3,,30853,19736,269,147,122
+pos_and_signif>=k,4,,29732,19156,304,169,135
+pos_and_signif>=k,5,,28738,18664,339,189,150
+pos_and_signif>=k,6,,27749,18152,415,240,175
+pos_and_signif>=k,7,,26683,17598,434,250,184
+pos_and_signif>=k,8,,25312,16891,469,272,197
+well_above_bg>=4 + mean_expr,4,3,24723,16616,527,309,218
+well_above_bg>=4 + mean_expr,4,4,24723,16544,527,308,219
+well_above_bg>=4 + mean_expr,4,4.5,24723,16229,543,317,226
+well_above_bg>=4 + mean_expr,4,5,24723,15643,600,356,244
+well_above_bg>=4 + mean_expr,4,5.5,24723,14974,645,388,257
+well_above_bg>=4 + mean_expr,4,6,24723,14244,693,415,278

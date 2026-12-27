@@ -1,0 +1,96 @@
+1: Cotrol1
+Identifiers: BioSample: SAMN28535296; Sample name: Cotrol; SRA: SRS13170046
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /isolate="missing"
+    /breed="missing"
+    /cultivar="missing"
+    /ecotype="missing"
+    /age="70 weeks old"
+    /development stage="missing"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535296	ID: 28535296
+
+2: Control2
+Identifiers: BioSample: SAMN28535382; Sample name: Control2; SRA: SRS13170047
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535382	ID: 28535382
+
+3: Control3
+Identifiers: BioSample: SAMN28535383; Sample name: Control3; SRA: SRS13170048
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535383	ID: 28535383
+
+4: Fused1
+Identifiers: BioSample: SAMN28535390; Sample name: Fused1; SRA: SRS13170049
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535390	ID: 28535390
+
+5: Fused2
+Identifiers: BioSample: SAMN28535391; Sample name: Fused2; SRA: SRS13170050
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535391	ID: 28535391
+
+6: Fused3
+Identifiers: BioSample: SAMN28535405; Sample name: Fused3; SRA: SRS13170051
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535405	ID: 28535405
+
+7: ISC1
+Identifiers: BioSample: SAMN28535406; Sample name: ISC1; SRA: SRS13170052
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535406	ID: 28535406
+
+8: ISC2
+Identifiers: BioSample: SAMN28535407; Sample name: ISC2; SRA: SRS13170053
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535407	ID: 28535407
+
+9: ISC3
+Identifiers: BioSample: SAMN28535408; Sample name: ISC3; SRA: SRS13170054
+Organism: Oryctolagus cuniculus
+Attributes:
+    /strain="New Zealand white rabbit"
+    /age="70 weeks old"
+    /sex="male"
+    /tissue="Ligamentum flavum"
+Accession: SAMN28535408	ID: 28535408
+
+

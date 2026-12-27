@@ -1,0 +1,572 @@
+[
+ {
+  "gsm": "GSM8796704",
+  "name": "nor_128_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693061"
+ },
+ {
+  "gsm": "GSM8796703",
+  "name": "nor_128_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693060"
+ },
+ {
+  "gsm": "GSM8796702",
+  "name": "nor_125_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693059"
+ },
+ {
+  "gsm": "GSM8796701",
+  "name": "nor_125_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693058"
+ },
+ {
+  "gsm": "GSM8796700",
+  "name": "nor_123_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693057"
+ },
+ {
+  "gsm": "GSM8796699",
+  "name": "nor_123_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693056"
+ },
+ {
+  "gsm": "GSM8796698",
+  "name": "nor_121_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693055"
+ },
+ {
+  "gsm": "GSM8796697",
+  "name": "nor_121_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693054"
+ },
+ {
+  "gsm": "GSM8796696",
+  "name": "nor_120_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693053"
+ },
+ {
+  "gsm": "GSM8796695",
+  "name": "nor_120_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "normal_LF",
+  "acc": "SRX27693052"
+ },
+ {
+  "gsm": "GSM8796694",
+  "name": "hyp_127_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693051"
+ },
+ {
+  "gsm": "GSM8796693",
+  "name": "hyp_127_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693050"
+ },
+ {
+  "gsm": "GSM8796692",
+  "name": "hyp_126_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693049"
+ },
+ {
+  "gsm": "GSM8796691",
+  "name": "hyp_126_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693048"
+ },
+ {
+  "gsm": "GSM8796690",
+  "name": "hyp_124_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693047"
+ },
+ {
+  "gsm": "GSM8796689",
+  "name": "hyp_124_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693046"
+ },
+ {
+  "gsm": "GSM8796688",
+  "name": "hyp_122_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693045"
+ },
+ {
+  "gsm": "GSM8796687",
+  "name": "hyp_122_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693044"
+ },
+ {
+  "gsm": "GSM8796686",
+  "name": "hyp_119_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693043"
+ },
+ {
+  "gsm": "GSM8796685",
+  "name": "hyp_119_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693042"
+ },
+ {
+  "gsm": "GSM8796684",
+  "name": "hyp_118_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693041"
+ },
+ {
+  "gsm": "GSM8796683",
+  "name": "hyp_118_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693040"
+ },
+ {
+  "gsm": "GSM8796682",
+  "name": "hyp_117_DP",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693039"
+ },
+ {
+  "gsm": "GSM8796681",
+  "name": "hyp_117_73",
+  "species": "Homo sapiens",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693038"
+ },
+ {
+  "gsm": "GSM8796680",
+  "name": "S4TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693037"
+ },
+ {
+  "gsm": "GSM8796679",
+  "name": "S4ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693036"
+ },
+ {
+  "gsm": "GSM8796678",
+  "name": "S473T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693035"
+ },
+ {
+  "gsm": "GSM8796677",
+  "name": "S3TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693034"
+ },
+ {
+  "gsm": "GSM8796676",
+  "name": "S3ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693033"
+ },
+ {
+  "gsm": "GSM8796675",
+  "name": "S373T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693032"
+ },
+ {
+  "gsm": "GSM8796674",
+  "name": "S2TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693031"
+ },
+ {
+  "gsm": "GSM8796673",
+  "name": "S2ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693030"
+ },
+ {
+  "gsm": "GSM8796672",
+  "name": "S273T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693029"
+ },
+ {
+  "gsm": "GSM8796671",
+  "name": "S1TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693028"
+ },
+ {
+  "gsm": "GSM8796670",
+  "name": "S1ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693027"
+ },
+ {
+  "gsm": "GSM8796669",
+  "name": "S173T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693026"
+ },
+ {
+  "gsm": "GSM8796668",
+  "name": "H3TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693025"
+ },
+ {
+  "gsm": "GSM8796667",
+  "name": "H3ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693024"
+ },
+ {
+  "gsm": "GSM8796666",
+  "name": "H373T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693023"
+ },
+ {
+  "gsm": "GSM8796665",
+  "name": "H2TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693022"
+ },
+ {
+  "gsm": "GSM8796664",
+  "name": "H2ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693021"
+ },
+ {
+  "gsm": "GSM8796663",
+  "name": "H273T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693020"
+ },
+ {
+  "gsm": "GSM8796662",
+  "name": "H1TLSC",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLSC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693019"
+ },
+ {
+  "gsm": "GSM8796661",
+  "name": "H1ST",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "tenocyte 1",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693018"
+ },
+ {
+  "gsm": "GSM8796660",
+  "name": "H173T",
+  "species": "Mus musculus",
+  "source": "Ligamentum flavum",
+  "tissue": "Ligamentum flavum",
+  "celltype": "TLPC",
+  "treatment": "hypertrophic_LF",
+  "acc": "SRX27693017"
+ },
+ {
+  "gsm": "GSM8796659",
+  "name": "TLSC_4",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLSC",
+  "treatment": "untreated",
+  "acc": "SRX27693016"
+ },
+ {
+  "gsm": "GSM8796658",
+  "name": "TLSC_3",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLSC",
+  "treatment": "untreated",
+  "acc": "SRX27693015"
+ },
+ {
+  "gsm": "GSM8796657",
+  "name": "TLSC_2",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLSC",
+  "treatment": "untreated",
+  "acc": "SRX27693014"
+ },
+ {
+  "gsm": "GSM8796656",
+  "name": "TLSC_1",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLSC",
+  "treatment": "untreated",
+  "acc": "SRX27693013"
+ },
+ {
+  "gsm": "GSM8796655",
+  "name": "ST_4",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "tenocyte 1",
+  "treatment": "untreated",
+  "acc": "SRX27693012"
+ },
+ {
+  "gsm": "GSM8796654",
+  "name": "ST_3",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "tenocyte 1",
+  "treatment": "untreated",
+  "acc": "SRX27693011"
+ },
+ {
+  "gsm": "GSM8796653",
+  "name": "ST_2",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "tenocyte 1",
+  "treatment": "untreated",
+  "acc": "SRX27693010"
+ },
+ {
+  "gsm": "GSM8796652",
+  "name": "ST_1",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "tenocyte 1",
+  "treatment": "untreated",
+  "acc": "SRX27693009"
+ },
+ {
+  "gsm": "GSM8796651",
+  "name": "73T_4",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLPC",
+  "treatment": "untreated",
+  "acc": "SRX27693008"
+ },
+ {
+  "gsm": "GSM8796650",
+  "name": "73T_3",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLPC",
+  "treatment": "untreated",
+  "acc": "SRX27693007"
+ },
+ {
+  "gsm": "GSM8796649",
+  "name": "73T_2",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLPC",
+  "treatment": "untreated",
+  "acc": "SRX27693006"
+ },
+ {
+  "gsm": "GSM8796648",
+  "name": "73T_1",
+  "species": "Mus musculus",
+  "source": "Achilles tendon",
+  "tissue": "Achilles tendon",
+  "celltype": "TLPC",
+  "treatment": "untreated",
+  "acc": "SRX27693005"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "acc": "SRX28340959",
+  "title": "GSM8906516: LDH; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "Ligamentum flavum",
+   "tissue": "Ligamentum flavum",
+   "cell line": "primary cell",
+   "cell type": "fibroblast",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ },
+ {
+  "acc": "SRX28340958",
+  "title": "GSM8906515: LSS; Homo sapiens; RNA-Seq",
+  "attrs": {
+   "source_name": "Ligamentum flavum",
+   "tissue": "Ligamentum flavum",
+   "cell line": "primary cell",
+   "cell type": "fibroblast",
+   "geo_loc_name": "missing",
+   "collection_date": "missing"
+  }
+ }
+]

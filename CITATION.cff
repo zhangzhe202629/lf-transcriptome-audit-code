@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite the repository snapshot and the article."
+title: "lf-transcriptome-audit: donor-aware audit of public ligamentum flavum transcriptomes (GSE113212)"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Zhezhe
+  - family-names: Wu
+    given-names: Shaoni
+  - family-names: Bao
+    given-names: Haiyang
+  - family-names: Zhang
+    given-names: Yuanhao
+  - family-names: Niu
+    given-names: Haonan
+  - family-names: Gao
+    given-names: Songsen
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://doi.org/10.5281/zenodo.XXXXXXX"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo DOI - to be reserved by the corresponding author before submission"

@@ -1,0 +1,29 @@
+R version 4.2.3 (2023-03-15 ucrt)
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+Running under: Windows 10 x64 (build 26340)
+
+Matrix products: default
+
+locale:
+[1] C
+system code page: 65001
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] fgsea_1.24.0      jsonlite_1.8.8    data.table_1.15.4 limma_3.54.2     
+
+loaded via a namespace (and not attached):
+ [1] Rcpp_1.0.12         msigdbr_7.5.1       magrittr_2.0.3     
+ [4] tidyselect_1.2.1    munsell_0.5.1       BiocParallel_1.32.6
+ [7] cowplot_1.1.3       babelgene_22.9      lattice_0.22-6     
+[10] colorspace_2.1-0    R6_2.5.1            rlang_1.1.3        
+[13] fastmatch_1.1-4     fansi_1.0.6         dplyr_1.1.4        
+[16] parallel_4.2.3      grid_4.2.3          gtable_0.3.5       
+[19] snow_0.4-4          utf8_1.2.4          cli_3.6.2          
+[22] withr_3.0.0         tibble_3.2.1        lifecycle_1.0.4    
+[25] Matrix_1.6-5        ggplot2_3.5.1       vctrs_0.6.5        
+[28] codetools_0.2-20    glue_1.7.0          compiler_4.2.3     
+[31] pillar_1.9.0        generics_0.1.3      scales_1.3.0       
+[34] pkgconfig_2.0.3    

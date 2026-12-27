@@ -1,0 +1,98 @@
+[
+ {
+  "acc": "SRX25637324",
+  "title": "T06",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-26",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "over_expression",
+   "BioSampleModel": "Human"
+  }
+ },
+ {
+  "acc": "SRX25637323",
+  "title": "T05",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-25",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "over_expression",
+   "BioSampleModel": "Human"
+  }
+ },
+ {
+  "acc": "SRX25637322",
+  "title": "T04",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-14",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "over_expression",
+   "BioSampleModel": "Human"
+  }
+ },
+ {
+  "acc": "SRX25637321",
+  "title": "T03",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-10",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "control",
+   "BioSampleModel": "Human"
+  }
+ },
+ {
+  "acc": "SRX25637320",
+  "title": "T02",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-02",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "control",
+   "BioSampleModel": "Human"
+  }
+ },
+ {
+  "acc": "SRX25637319",
+  "title": "T01",
+  "attrs": {
+   "isolate": "NKMU",
+   "age": "not applicable",
+   "biomaterial_provider": "not applicable",
+   "collection_date": "2023-11-01",
+   "geo_loc_name": "China: nanjing",
+   "sex": "not applicable",
+   "tissue": "Ligamentum flavum",
+   "sample_type": "tissue sample",
+   "treatment": "control",
+   "BioSampleModel": "Human"
+  }
+ }
+]

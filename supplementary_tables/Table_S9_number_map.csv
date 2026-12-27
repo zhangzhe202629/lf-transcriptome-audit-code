@@ -1,0 +1,52 @@
+﻿Number or claim,Value,Where used,Source file,Script / step
+GEO search: series returned / included / excluded,10 / 9 / 1 (GSE289693 excluded),"Abstract, 2.1, 3.1, Table 1, Figure 1",work/supp/S1_search_log.csv,scripts/00c_inventory_tables.py
+GSE113212 donors per group (LDH / LSS),"4 / 4, all male; 19-24 vs 75-83 years","Abstract, 3.2, Figure 2A",GSE113212 series matrix; work/supp/S2a_GSE113212_samples.csv,scripts/00c_inventory_tables.py
+Probes in GEO series matrix (probe universe),"35,789",2.3,data/GSE113212_probe_ids.txt,scripts/01_pipeline_limma.R step 0-1
+Annotated probes with gene symbol,"31,254",2.3 (implied),data/GPL17077_annot.tsv,scripts/05_probe_filter_scan.R
+Probes retained (gIsWellAboveBG in >=4/8 arrays),"24,723",2.3,results/probe_matrices.rds,scripts/05_probe_filter_scan.R
+Genes after probe-to-symbol collapse,"16,616","Abstract, 2.3, 3.3, 3.4, 3.6",results/limma_full.csv,scripts/01_pipeline_limma.R step 2
+Genes at q < 0.05 (full model),527,"Abstract, 3.3, 3.4, Fig 2B/3",results/limma_full.csv,scripts/01_pipeline_limma.R step 3
+Higher / lower in elderly LSS,309 / 218,"Abstract, 3.3, Fig 3",results/limma_full.csv,scripts/01_pipeline_limma.R step 3
+LOO range of significant genes,0-601,"Abstract, 3.4, Fig 2B",results/loo_summary.csv,scripts/01_pipeline_limma.R step 4
+LOO retention median (range),2.5% (0.0-75.1%),"Abstract, 3.4",results/loo_summary.csv,scripts/01_pipeline_limma.R step 4
+Deletions leaving <35 genes,Five,3.4,results/loo_summary.csv,scripts/01_pipeline_limma.R step 4
+Best / worst deletion,remove 82y: 601 genes (75.1%); remove 20y: 0 genes (0.0%),"3.4, Fig 2B",results/loo_summary.csv,scripts/01_pipeline_limma.R step 4
+Moderated-t correlation (LOO vs full),r = 0.96-0.98; sign flips 0%,3.4,results/loo_summary.csv,scripts/01_pipeline_limma.R step 4
+Genes significant in all 8 deletion models,0 of 527,3.4,results/jackknife_per_gene.csv,scripts/01_pipeline_limma.R step 4
+Unordered 4v4 partitions (labelled assignments),35 (70),"2.4, 3.4, Fig 2C",results/partitions.csv,scripts/01_pipeline_limma.R step 5
+Observed partition significant genes,527,"3.4, Fig 2C",results/partitions.csv,scripts/01_pipeline_limma.R step 5
+Other 34 partitions,33 partitions: 0 genes; 1 partition: 1 gene,"3.4, Fig 2C",results/partitions.csv,scripts/01_pipeline_limma.R step 5
+Minimum single-gene partition probability,"1/35 = 0.0286; 3,003 of 16,616 genes (18.1%) at the floor","2.4, 3.4, Fig 2C",results/gene_partition_p.csv,scripts/01_pipeline_limma.R step 5
+Hallmark sets tested / top-20 positive NES at FDR<0.05,50 / 18,"3.3, Fig 4",results/gsea_hallmark_all50.csv,scripts/01_pipeline_limma.R step 6
+Hallmark gene-set table MD5,84ca54921d52b4f68b4d3b124d83a8e4,2.3,results/hallmark_genesets_used.csv,scripts/06_make_numbers.py
+GSE205215 table: rows / finite fold change,"23,408 / 21,048",3.6,data/GSE205215_Control_vs_ISC.csv,scripts/03_rabbit_orthology.py
+Human genes with strict 1:1 rabbit orthologue / with finite rabbit FC,"9,422 / 8,864",3.6,work/supp/S6_orthology_concordance.csv,scripts/03_rabbit_orthology.py
+Human q<0.05 genes represented (up/down),262 (172/90),"3.6, Fig 5",work/supp/S6b_strict_pairs.csv,scripts/03_rabbit_orthology.py
+Concordance human-up / human-down / overall,75.6% / 58.9% / 69.8%,"3.6, Abstract, Fig 5B",work/rabbit_results.json,scripts/03_rabbit_orthology.py
+Median rabbit log2FC (up/down/rest),0.348 / -0.166 / 0.035,3.6,work/rabbit_results.json,scripts/03_rabbit_orthology.py
+Spearman rho (human vs rabbit),0.191 (all matched); 0.44 (262 hits),"3.6, Fig 5A",work/rabbit_results.json,scripts/03_rabbit_orthology.py
+Rabbit-table significant in same direction,21 of 262,3.6,work/rabbit_results.json,scripts/03_rabbit_orthology.py
+Sensitivity: symbol matching,"11,172 genes; 339 hits; 69.0%",3.6,work/rabbit_results.json,scripts/03_rabbit_orthology.py
+"Sensitivity: 1:1 orthologue, rabbit mean count >=10","7,088 genes; 203 hits; 73.9%",3.6,work/rabbit_results.json,scripts/03_rabbit_orthology.py
+GSE289694 composition,"57 libs: 24 human LF (14 H / 10 N), 33 mouse (21 LF / 12 Achilles)","3.1, Table 2",work/supp/S8a_GSE289694_inventory.csv,scripts/00c_inventory_tables.py
+GSE289693 composition,26 mouse Achilles-tendon amplicon libraries,"3.1, Table 1",work/supp/S8b_GSE289693_inventory.csv,scripts/00c_inventory_tables.py
+GEO/SRA spot counts GSE274589,22.0-25.9 million spots per library,3.7,meta/sra_GSE274589.xml,scripts/00c_inventory_tables.py
+GSE274589 truncated libraries,"T02 (control) and T06 (overexpression): legacy binary .xls (BIFF8), 65,535 data rows, 17,494 genes reported","3.7, 4.2, Figure 1 / Table 2 notes, S7a",work/supp/S7a_GSE274589_library_QC.csv,scripts/04_gse274589_qc.py (xlrd 2.0.1)
+GSE274589 complete libraries,"T01, T03, T04, T05: UTF-16LE tab-delimited text with .xls extension, 229,225 exon rows, 61,089 genes","3.7, S7a",work/supp/S7a_GSE274589_library_QC.csv,scripts/04_gse274589_qc.py
+GSE274589 genes at FPKM >= 0.1,"6,486-6,762 (truncated) vs 23,039-24,803 (complete)","3.7, 4.2",work/supp/S7a_GSE274589_library_QC.csv,scripts/04_gse274589_qc.py
+GSE274589 library size,"sum FPKM 107,762-110,216 (truncated) vs 449,540-549,311 (complete); sum cov 0.61-0.64M vs 2.67-3.22M",S7a,work/supp/S7a_GSE274589_library_QC.csv,scripts/04_gse274589_qc.py
+GSE274589 QC pass rule,"pass = complete exon table AND >=12,000 genes at FPKM >= 0.1 (pre-specified)",S7a,work/supp/S7a_GSE274589_library_QC.csv,scripts/04_gse274589_qc.py
+GSE274589 expressed set and symbol collapse,"24,910 genes expressed (FPKM >= 0.1 in >=2 passing libraries); 23,328 after collapsing 1,582 duplicated symbols","3.7, S7b",work/274589_gene_fpkm.csv; work/qc274589.json,scripts/04_gse274589_qc.py
+GSE274589 3v3 and 2v2 models,"3v3: T01,T02,T03 vs T04,T05,T06; 2v2: T01,T03 vs T04,T05; 23,328 genes each; 0 genes at q < 0.05 (min q 0.999993 / 0.388)","3.7, S7b",work/supp/S7b_GSE274589_models.csv,scripts/04_qc_274589_de.R (limma 3.54.2)
+GSE274589 vs GSE113212 concordance,"12,037 matched genes; 47.2% same direction; r = -0.14, rho = -0.10 (2v2); 3v3 47.2%, r = -0.14","3.7, S7c, S7d",work/supp/S7c_GSE274589_concordance.csv,scripts/04_gse274589_qc.py
+GSE113212 hits in GSE274589,380 hits matched; 45.5% same direction (2v2),"3.7, S7c",work/supp/S7c_GSE274589_concordance.csv,scripts/04_gse274589_qc.py
+GSE274589 SRA depth / layout,"single-end; 22,006,613-25,857,241 spots; 6.60-7.76 Gb per run; mapping rate not deposited","3.7, S7a",meta/sra_GSE274589.xml,scripts/00c_inventory_tables.py; scripts/04_gse274589_qc.py
+Probe filter sensitivity scan,"14,244-22,231 genes and 100-693 hits across 23 detection rules; no rule returns 18,243 / 674","2.3, results/probe_filter_scan.csv",results/probe_filter_scan.csv,scripts/05_probe_filter_scan.R
+Partitions with 0 / 1 genes at q<0.05 among the 34 non-observed partitions,33 / 1,"Abstract, Key points 3, Figure 2C, 3.4",Table_S4c_partition_enumeration_35.csv,scripts/01_pipeline_limma.R step 5
+Donor codes and ages,"L1 20, L2 20, L3 24, L4 19 (GSM3100386-389); S1 75, S2 83, S3 80, S4 82 (GSM3100390-393)","3.2, Figure 2B, Table S2a",Table_S2a_GSE113212_sample_metadata.csv,scripts/01_pipeline_limma.R step 0
+LOO after removing L2 (20 y) / S3 (80 y) / S4 (82 y),0 / 0 / 601,"3.4, Figure 2B",Table_S4a_LOO_summary.csv,scripts/01_pipeline_limma.R step 4
+"Probe-filter scan (no filter, k=1..8)","genes 22,231/19,032/17,626/17,077/16,616/16,166/15,693/15,182/14,531; DEG 100/268/436/484/527/531/589/557/610",Supplementary Methods S2.3,Table_SM2_probe_filter_scan.csv,scripts/05_probe_filter_scan.R
+"Old-version universe 18,243 symbols / 674 genes",superseded; 621 XLOC labels in archived output,Supplementary Methods S2.3,not reproduced by the frozen pipeline,archived output (v2)
+GSE274589 genes tested in both models,"23,328","3.7, Table S7b",Table_S7b_GSE274589_DExpression_models.csv,scripts/04_qc_274589_de.R
+Hallmark top-20 positive NES with FDR<0.05,18 of 20,"3.3, Figure 4",Table_S5a_gsea_hallmark_all50.csv,scripts/02_figures.R
+GEO search repeat,"2026-12-27, same ten records","2.1, 2.7, 1",Table_S1_GEO_search_log.csv,NCBI E-utilities esearch gds

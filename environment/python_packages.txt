@@ -1,0 +1,26 @@
+Python packages used by the scripts (recorded from the verified v6 run)
+===========================================================================
+Interpreter: Python 3.13.16 (win64) - any Python >= 3.8 should work; install with
+    python -m pip install -r environment/requirements.txt
+
+REQUIRED
+  python-docx==1.2.0    # 07, 08b, 10   (Word documents: manuscript, Supplementary Methods, audit)
+  pandas==3.1.2         # 08, 08b, 10   (summary tables and Supplementary tables; pulls in numpy)
+  openpyxl==3.1.5       # 08            (writes Supplementary .xlsx workbooks; reads .xlsx with data_only)
+  xlrd==2.0.1           # 04            (legacy BIFF8 .xls exon tables in GSE274589_RAW.tar)
+  lxml==6.2.1           # required by python-docx
+
+OPTIONAL
+  certifi               # current CA bundle for scripts/dl_any.py on TLS-inspecting networks
+  (not installed in the verified run; Windows/macOS system trust store was used instead)
+
+STANDARD LIBRARY ONLY (no installation needed)
+  csv, json, gzip, tarfile, zipfile, hashlib, io, os, re, sys, shutil, subprocess,
+  collections, math, statistics, time, threading, queue, ssl, urllib.request, urllib.error,
+  xml.etree.ElementTree
+
+Notes
+  * 00b (download) and dl_any.py use Python urllib only - curl is not required.
+  * 06, 06b, 03, 09, 00c, 00_search_geo use the standard library only.
+  * An earlier draft of this file stated that numpy/pandas/python-docx were not required; that
+    was wrong and has been corrected.  scripts/00_check_environment.py enforces the list above.

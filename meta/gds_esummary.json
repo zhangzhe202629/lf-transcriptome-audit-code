@@ -1,0 +1,876 @@
+{
+ "GSE113212": {
+  "uid": "200113212",
+  "accession": "GSE113212",
+  "gds": "",
+  "title": "The hypertrophy of the ligamentum flavum is assosciated with activation of the unfolded protein respone",
+  "summary": "To investigate the gene expression compared the hypertrophic ligament of elderly with non-hypertrophic ligament of young",
+  "gpl": "17077",
+  "gse": "113212",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by array",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2018/04/17",
+  "suppfile": "TXT",
+  "samples": [
+   {
+    "accession": "GSM3100390",
+    "title": "Flavum_elderly_75 year old"
+   },
+   {
+    "accession": "GSM3100393",
+    "title": "Flavum_elderly_82 year old"
+   },
+   {
+    "accession": "GSM3100387",
+    "title": "Flavum_young_20 year old_2"
+   },
+   {
+    "accession": "GSM3100388",
+    "title": "Flavum_young_24 year old"
+   },
+   {
+    "accession": "GSM3100391",
+    "title": "Flavum_elderly_83 year old"
+   },
+   {
+    "accession": "GSM3100389",
+    "title": "Flavum_young_19 year old"
+   },
+   {
+    "accession": "GSM3100386",
+    "title": "Flavum_young_20 year old_1"
+   },
+   {
+    "accession": "GSM3100392",
+    "title": "Flavum_elderly_80 year old"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 8,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE113nnn/GSE113212/",
+  "geo2r": "yes",
+  "bioproject": "PRJNA450431"
+ },
+ "GSE271018": {
+  "uid": "200271018",
+  "accession": "GSE271018",
+  "gds": "",
+  "title": "Single-cell RNA sequencing reveals the CRTAC1+ population actively contributes to the pathogenesis of spinal ligament degeneration by SPP1+ macrophage",
+  "summary": "Degenerative spinal stenosis is a chronic disease that affects the spinal ligaments and associated bones, resulting in back pain and disorders of the limbs among the elderly population. There are few preventive strategies for such ligament degeneration. We here aimed to establish a comprehensive transcriptomic atlas of ligament tissues to identify high-priority targets for pharmaceutical treatment of ligament degeneration. Here, single-cell RNA sequencing was performed on six degenerative ligaments and three traumatic ligaments to understand tissue heterogeneity.",
+  "gpl": "24676",
+  "gse": "271018",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2024/07/31",
+  "suppfile": "RDS",
+  "samples": [
+   {
+    "accession": "GSM8367266",
+    "title": "DSS6, scRNAseq"
+   },
+   {
+    "accession": "GSM8367263",
+    "title": "DSS3, scRNAseq"
+   },
+   {
+    "accession": "GSM8367260",
+    "title": "HC3, scRNAseq"
+   },
+   {
+    "accession": "GSM8367264",
+    "title": "DSS4, scRNAseq"
+   },
+   {
+    "accession": "GSM8367261",
+    "title": "DSS1, scRNAseq"
+   },
+   {
+    "accession": "GSM8367258",
+    "title": "HC1, scRNAseq"
+   },
+   {
+    "accession": "GSM8367262",
+    "title": "DSS2, scRNAseq"
+   },
+   {
+    "accession": "GSM8367259",
+    "title": "HC2, scRNAseq"
+   },
+   {
+    "accession": "GSM8367265",
+    "title": "DSS5, scRNAseq"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 9,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [
+   "39158018"
+  ],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271018/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1129430"
+ },
+ "GSE267819": {
+  "uid": "200267819",
+  "accession": "GSE267819",
+  "gds": "",
+  "title": "Single-cell analysis reveals fibroblast heterogeneity and myofibroblast conversion in ligamentum flavum hypertrophy",
+  "summary": "The ligamentum flavum (LF) is a crucial structure in maintaining spinal stability; however, hypertrophy of the LF is a significant contributor to lumbar spinal canal stenosis (LSCS). However, the mechanisms linking LF hypertrophy to the exacerbation of LSCS remain incompletely understood. In this study, we investigated the cellular proportions and signaling pathways observed in the hypertrophied LF using single-cell RNA sequencing (scRNA-seq). The LF tissues were obtained from three patients undergoing decompressive surgery at the lumbar level. These patients had been diagnosed with LSCS prior to surgery and had an LF thickness exceeding 4 mm. After single-cell dissociation of the LF tissues, scRNA-seq was performed. Fibroblasts accounted  for 75% of the total cells, followed by endothelial cells, T cells, macrophages, and B cells. Among heterogeneous types of fibroblasts, we identified that a subset of fibroblasts trans-differentiated into myofibroblasts. Two types of macrophages that exhibited phenotypic plasticity akin to M1 and M2 states were observed. We also identified novel signaling pathways involved in fibroblast and immune cell interaction in the hypertrophied LF, such as GAS and GRN, as well as known signaling pathways, such as TGF-\u03b2, PDGF, CXCL, and ANGPTL. Our study highlights the transdifferentiation process from fibroblasts to myofibroblasts in the hypertrophied LF through intrinsic changes in and extrinsic influences of fibroblasts.",
+  "gpl": "18573",
+  "gse": "267819",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2024/12/09",
+  "suppfile": "MTX, TSV",
+  "samples": [
+   {
+    "accession": "GSM8279256",
+    "title": "LFH1, replicated 1, scRNAseq"
+   },
+   {
+    "accession": "GSM8279257",
+    "title": "LFH2, replicated 2, scRNAseq"
+   },
+   {
+    "accession": "GSM8279258",
+    "title": "LFH3, replicated 3, scRNAseq"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 3,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [
+   "39653186"
+  ],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267819/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1113314"
+ },
+ "GSE294458": {
+  "uid": "200294458",
+  "accession": "GSE294458",
+  "gds": "",
+  "title": "Single-Cell RNA-Seq uncovers lineage-specific regulatory alterations of fibroblasts and endothelial cells in ligamentum flavum hypertrophy",
+  "summary": "Lumbar spinal stenosis (LSS) represents a major global healthcare burden resulting in back pain and disorders of the limbs among the elderly population. The hypertrophy of ligamentum flavum (HLF), marked by fibrosis and inflammation, significantly contributes to LSS. Fibroblasts and endothelial cells are two important cells in the pathological process of ligamentum flavum (LF) fibrosis and inflammation. These two cells exhibit heterogeneity in various fibrotic diseases, yet their heterogeneity in LF fibrosis remains poorly defined. Using single-cell RNA-seq, we examined the alterations of fibroblasts, endothelial cells, and key genes in the hypertrophic LF, aiming to establish a comprehensive single-cell atlas of LF to identify high-priority targets for pharmaceutical treatment of LSS. Here, we find there are five distinct subpopulations of LF fibroblasts: secretory-papillary, secretory-reticular, mesenchymal, pro-inflammatory, and unknown. Importantly, in HLF, the proportion of mesenchymal fibroblast subpopulations increases significantly compared to normal LF (NLF), reflecting their close association with the pathogenesis of HLF. Furthermore, critical target genes that might be involved in HLF and fibrosis, such as MGP, ASPN, OGN, LUM, and CTSK, are identified. In addition, we also investigate the heterogeneity of endothelial cells and highlight the critical role of AECs subpopulation in LF fibrosis. This study will contribute to our understanding of the pathogenesis of HLF and offer possible targets for the treatment of fibrotic diseases.",
+  "gpl": "24676",
+  "gse": "294458",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2025/05/01",
+  "suppfile": "MTX, TSV",
+  "samples": [
+   {
+    "accession": "GSM8906515",
+    "title": "LSS"
+   },
+   {
+    "accession": "GSM8906516",
+    "title": "LDH"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 2,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [
+   "40443657"
+  ],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE294nnn/GSE294458/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1249490"
+ },
+ "GSE274589": {
+  "uid": "200274589",
+  "accession": "GSE274589",
+  "gds": "",
+  "title": "RMRP accelerates ligamentum flavum hypertrophy by regulating GSDMD-mediated pyroptosis through Gli1 SUMOylation",
+  "summary": "Through the RIP experiment, our group found lnc-RMRP was physically associated with Gli1 and exhibited enrichment in Gli1-activated LF cells. Histological studies revealed elevated expression of RMRP in hypertrophic LF. In vitro experiments further confirmed that RMRP promoted Gli1 SUMO modification and nucleus transfer. Mechanistically, RMRP induced GSDMD-mediated pyroptosis, proinflammatory activation, and collagen expression through the Hedgehog pathway. Notably, the mechanical stress-induced hypertrophy of LF in rabbit exhibited analogous pathological changes of LF fibrosis occurred in human and showed enhanced levels of collagen and \u03b1-SMA. Knockdown of RMRP resulted in the decreased expression of fibrosis and pyroptosis-related proteins, ultimately ameliorating fibrosis.",
+  "gpl": "24676",
+  "gse": "274589",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Other",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2025/08/31",
+  "suppfile": "XLS",
+  "samples": [
+   {
+    "accession": "GSM8453280",
+    "title": "T03"
+   },
+   {
+    "accession": "GSM8453283",
+    "title": "T06"
+   },
+   {
+    "accession": "GSM8453278",
+    "title": "T01"
+   },
+   {
+    "accession": "GSM8453281",
+    "title": "T04"
+   },
+   {
+    "accession": "GSM8453279",
+    "title": "T02"
+   },
+   {
+    "accession": "GSM8453282",
+    "title": "T05"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 6,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274589/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1145660"
+ },
+ "GSE205215": {
+  "uid": "200205215",
+  "accession": "GSE205215",
+  "gds": "",
+  "title": "Changes in gene expression profile caused by mechanical stress in the ligamentum flavum -long term rabbit model-",
+  "summary": "To identify the changes in gene expression profile caused by mechanical stress in the ligamentum flavum, we performed resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation to concentrate the mechanical stress with segmental instability at the L3-4 level. The control group underwent only surgical exposure as a sham operation. Both groups of rabbits were sacrificed at 1 year after surgery and total RNA were extracted from ligamentum flavum.",
+  "gpl": "28443",
+  "gse": "205215",
+  "taxon": "Oryctolagus cuniculus",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2023/01/07",
+  "suppfile": "XLSX",
+  "samples": [
+   {
+    "accession": "GSM6208720",
+    "title": "ISC3"
+   },
+   {
+    "accession": "GSM6208717",
+    "title": "Fused3"
+   },
+   {
+    "accession": "GSM6208714",
+    "title": "Control3"
+   },
+   {
+    "accession": "GSM6208715",
+    "title": "Fused1"
+   },
+   {
+    "accession": "GSM6208718",
+    "title": "ISC1"
+   },
+   {
+    "accession": "GSM6208712",
+    "title": "Cotrol1"
+   },
+   {
+    "accession": "GSM6208716",
+    "title": "Fused2"
+   },
+   {
+    "accession": "GSM6208713",
+    "title": "Cotrol2"
+   },
+   {
+    "accession": "GSM6208719",
+    "title": "ISC2"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 9,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [
+   "36583686"
+  ],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE205nnn/GSE205215/",
+  "geo2r": "no",
+  "bioproject": "PRJNA839445"
+ },
+ "GSE204798": {
+  "uid": "200204798",
+  "accession": "GSE204798",
+  "gds": "",
+  "title": "Changes in gene expression profile caused by mechanical stress in the ligamentum flavum -short term rabbit model-",
+  "summary": "To identify the changes in gene expression profile caused by mechanical stress in the ligamentum flavum, we performed resection of the L3-4 supraspinal muscle and L2-3, L4-5 posterolateral fusion with instrumentation to concentrate the mechanical stress with segmental instability at the L3-4 level. The control group underwent only surgical exposure as a sham operation. Both groups of rabbits were sacrificed at 16 weeks after surgery and total RNA were extracted from ligamentum flavum.",
+  "gpl": "7083",
+  "gse": "204798",
+  "taxon": "Oryctolagus cuniculus",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by array",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2022/05/26",
+  "suppfile": "TXT",
+  "samples": [
+   {
+    "accession": "GSM6194031",
+    "title": "Ligamentum flavum.Control level (L3/4)"
+   },
+   {
+    "accession": "GSM6194032",
+    "title": "Ligamentum flavum.Fused level (L2/3, L4/5)"
+   },
+   {
+    "accession": "GSM6194033",
+    "title": "Ligamentum flavum.Control level (L2/3, L4/5)"
+   },
+   {
+    "accession": "GSM6194030",
+    "title": "Ligamentum flavum.ISC level (L3/4)"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 4,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [
+   "31022154"
+  ],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE204nnn/GSE204798/",
+  "geo2r": "yes",
+  "bioproject": "PRJNA842360"
+ },
+ "GSE206560": {
+  "uid": "200206560",
+  "accession": "GSE206560",
+  "gds": "",
+  "title": "circRNA-sequencing",
+  "summary": "circRNA sequencing for 6 samples",
+  "gpl": "20301",
+  "gse": "206560",
+  "taxon": "Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Methylation profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2022/10/31",
+  "suppfile": "BED, XLSX",
+  "samples": [
+   {
+    "accession": "GSM6256888",
+    "title": "ligamentum flavum , ossified ,rep 1"
+   },
+   {
+    "accession": "GSM6256885",
+    "title": "ligamentum flavum ,non ossified ,rep 1"
+   },
+   {
+    "accession": "GSM6256882",
+    "title": "ligamentum flavum , ossified IP,rep 1"
+   },
+   {
+    "accession": "GSM6256879",
+    "title": "ligamentum flavum ,non ossified IP,rep 1"
+   },
+   {
+    "accession": "GSM6256880",
+    "title": "ligamentum flavum ,non ossified IP,rep 2"
+   },
+   {
+    "accession": "GSM6256886",
+    "title": "ligamentum flavum ,non ossified ,rep 2"
+   },
+   {
+    "accession": "GSM6256883",
+    "title": "ligamentum flavum , ossified IP,rep 2"
+   },
+   {
+    "accession": "GSM6256881",
+    "title": "ligamentum flavum ,non ossified IP,rep 3"
+   },
+   {
+    "accession": "GSM6256889",
+    "title": "ligamentum flavum , ossified ,rep 2"
+   },
+   {
+    "accession": "GSM6256890",
+    "title": "ligamentum flavum , ossified ,rep 3"
+   },
+   {
+    "accession": "GSM6256887",
+    "title": "ligamentum flavum ,non ossified ,rep 3"
+   },
+   {
+    "accession": "GSM6256884",
+    "title": "ligamentum flavum , ossified IP,rep 3"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 12,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE206nnn/GSE206560/",
+  "geo2r": "yes",
+  "bioproject": "PRJNA851382"
+ },
+ "GSE289693": {
+  "uid": "200289693",
+  "accession": "GSE289693",
+  "gds": "",
+  "title": "Identification of the tendon/ligament stem cell in mice and humans [Amplicon]",
+  "summary": "Lumbar spinal stenosis (LSS), a narrowing of the spinal canal resulting in pain and loss of mobility, is one of the most common forms of degenerative disease. LSS is commonly caused by hypertrophy of the ligamentum flavum leading to compression of the spinal canal. LSS lacks medical therapies in part due to identity of the tendon/ligament stem cell (TLSC) generating tenocytes and its role in LF hypertrophy remaining unknown, preventing the rational development of therapies targeting the specific cell types driving LSS-associated ligament hypertrophy. Here, we identify for the first time the TLSC as a Lin-Thy1.2-Sca1-CD73+CD140a- population displaying formal evidence of stemness present in multiple tendon/ligament sites. This TLSC resides in a peri-entheseal niche and is capable of serial self-renewal and generation of tendon organoids after transplantation. The lineage of this stem cell was traced in vivo using Cas9-mediated somatic variants, identifying that this TLSC generates mature tenocytes in vivo. A mouse model of LSS was developed, finding that LSS induction led to cell intrinsic reprogramming of this TLSC to increase their output of mature tenocytes, and this pathologic expansion was dependent on calcium channel signaling. This same TLSC was identified in humans and displays conserved stemness in xenograft models. Both the numbers of this human TLSC and its tenocyte production capacity in xenograft organoid assays were enhanced in the setting of human LSS, identifying cell intrinsic contribution of this human TLSC to LSS pathology. Taken together, this work identifies the TLSC in humans and mice and establishes dysregulated differentiation of this cell as a mechanism contributing to LSS.",
+  "gpl": "24247",
+  "gse": "289693",
+  "taxon": "Mus musculus",
+  "entrytype": "GSE",
+  "gdstype": "Other",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2026/08/31",
+  "suppfile": "CSV",
+  "samples": [
+   {
+    "accession": "GSM8796645",
+    "title": "MUS06-P10"
+   },
+   {
+    "accession": "GSM8796625",
+    "title": "MUS01-P11"
+   },
+   {
+    "accession": "GSM8796622",
+    "title": "MUS01-P08"
+   },
+   {
+    "accession": "GSM8796642",
+    "title": "MUS05-P11"
+   },
+   {
+    "accession": "GSM8796628",
+    "title": "MUS02-P09"
+   },
+   {
+    "accession": "GSM8796631",
+    "title": "MUS03-P09"
+   },
+   {
+    "accession": "GSM8796634",
+    "title": "MUS03-P12"
+   },
+   {
+    "accession": "GSM8796627",
+    "title": "MUS02-P08"
+   },
+   {
+    "accession": "GSM8796647",
+    "title": "MUS06-P12"
+   },
+   {
+    "accession": "GSM8796630",
+    "title": "MUS02-P11"
+   },
+   {
+    "accession": "GSM8796636",
+    "title": "MUS04-P09"
+   },
+   {
+    "accession": "GSM8796639",
+    "title": "MUS04-P12"
+   },
+   {
+    "accession": "GSM8796633",
+    "title": "MUS03-P11"
+   },
+   {
+    "accession": "GSM8796635",
+    "title": "MUS04-P08"
+   },
+   {
+    "accession": "GSM8796632",
+    "title": "MUS03-P10"
+   },
+   {
+    "accession": "GSM8796644",
+    "title": "MUS06-P09"
+   },
+   {
+    "accession": "GSM8796638",
+    "title": "MUS04-P11"
+   },
+   {
+    "accession": "GSM8796641",
+    "title": "MUS05-P10"
+   },
+   {
+    "accession": "GSM8796624",
+    "title": "MUS01-P10"
+   },
+   {
+    "accession": "GSM8796637",
+    "title": "MUS04-P10"
+   },
+   {
+    "accession": "GSM8796640",
+    "title": "MUS05-P09"
+   },
+   {
+    "accession": "GSM8796626",
+    "title": "MUS01-P12"
+   },
+   {
+    "accession": "GSM8796629",
+    "title": "MUS02-P10"
+   },
+   {
+    "accession": "GSM8796646",
+    "title": "MUS06-P11"
+   },
+   {
+    "accession": "GSM8796643",
+    "title": "MUS05-P12"
+   },
+   {
+    "accession": "GSM8796623",
+    "title": "MUS01-P09"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 26,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE289nnn/GSE289693/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1224199"
+ },
+ "GSE289694": {
+  "uid": "200289694",
+  "accession": "GSE289694",
+  "gds": "",
+  "title": "Identification of the tendon/ligament stem cell in mice and humans [RNA-seq]",
+  "summary": "Lumbar spinal stenosis (LSS), a narrowing of the spinal canal resulting in pain and loss of mobility, is one of the most common forms of degenerative disease. LSS is commonly caused by hypertrophy of the ligamentum flavum leading to compression of the spinal canal. LSS lacks medical therapies in part due to identity of the tendon/ligament stem cell (TLSC) generating tenocytes and its role in LF hypertrophy remaining unknown, preventing the rational development of therapies targeting the specific cell types driving LSS-associated ligament hypertrophy. Here, we identify for the first time the TLSC as a Lin-Thy1.2-Sca1-CD73+CD140a- population displaying formal evidence of stemness present in multiple tendon/ligament sites. This TLSC resides in a peri-entheseal niche and is capable of serial self-renewal and generation of tendon organoids after transplantation. The lineage of this stem cell was traced in vivo using Cas9-mediated somatic variants, identifying that this TLSC generates mature tenocytes in vivo. A mouse model of LSS was developed, finding that LSS induction led to cell intrinsic reprogramming of this TLSC to increase their output of mature tenocytes, and this pathologic expansion was dependent on calcium channel signaling. This same TLSC was identified in humans and displays conserved stemness in xenograft models. Both the numbers of this human TLSC and its tenocyte production capacity in xenograft organoid assays were enhanced in the setting of human LSS, identifying cell intrinsic contribution of this human TLSC to LSS pathology. Taken together, this work identifies the TLSC in humans and mice and establishes dysregulated differentiation of this cell as a mechanism contributing to LSS.",
+  "gpl": "24676;24247",
+  "gse": "289694",
+  "taxon": "Mus musculus; Homo sapiens",
+  "entrytype": "GSE",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "ptechtype": "",
+  "valtype": "",
+  "ssinfo": "",
+  "subsetinfo": "",
+  "pdat": "2026/08/31",
+  "suppfile": "TSV",
+  "samples": [
+   {
+    "accession": "GSM8796649",
+    "title": "73T_2"
+   },
+   {
+    "accession": "GSM8796695",
+    "title": "nor_120_73"
+   },
+   {
+    "accession": "GSM8796669",
+    "title": "S173T"
+   },
+   {
+    "accession": "GSM8796652",
+    "title": "ST_1"
+   },
+   {
+    "accession": "GSM8796689",
+    "title": "hyp_124_73"
+   },
+   {
+    "accession": "GSM8796672",
+    "title": "S273T"
+   },
+   {
+    "accession": "GSM8796692",
+    "title": "hyp_126_DP"
+   },
+   {
+    "accession": "GSM8796658",
+    "title": "TLSC_3"
+   },
+   {
+    "accession": "GSM8796698",
+    "title": "nor_121_DP"
+   },
+   {
+    "accession": "GSM8796661",
+    "title": "H1ST"
+   },
+   {
+    "accession": "GSM8796678",
+    "title": "S473T"
+   },
+   {
+    "accession": "GSM8796701",
+    "title": "nor_125_73"
+   },
+   {
+    "accession": "GSM8796681",
+    "title": "hyp_117_73"
+   },
+   {
+    "accession": "GSM8796675",
+    "title": "S373T"
+   },
+   {
+    "accession": "GSM8796655",
+    "title": "ST_4"
+   },
+   {
+    "accession": "GSM8796677",
+    "title": "S3TLSC"
+   },
+   {
+    "accession": "GSM8796651",
+    "title": "73T_4"
+   },
+   {
+    "accession": "GSM8796697",
+    "title": "nor_121_73"
+   },
+   {
+    "accession": "GSM8796654",
+    "title": "ST_3"
+   },
+   {
+    "accession": "GSM8796700",
+    "title": "nor_123_DP"
+   },
+   {
+    "accession": "GSM8796674",
+    "title": "S2TLSC"
+   },
+   {
+    "accession": "GSM8796657",
+    "title": "TLSC_2"
+   },
+   {
+    "accession": "GSM8796686",
+    "title": "hyp_119_DP"
+   },
+   {
+    "accession": "GSM8796694",
+    "title": "hyp_127_DP"
+   },
+   {
+    "accession": "GSM8796660",
+    "title": "H173T"
+   },
+   {
+    "accession": "GSM8796680",
+    "title": "S4TLSC"
+   },
+   {
+    "accession": "GSM8796663",
+    "title": "H273T"
+   },
+   {
+    "accession": "GSM8796683",
+    "title": "hyp_118_73"
+   },
+   {
+    "accession": "GSM8796666",
+    "title": "H373T"
+   },
+   {
+    "accession": "GSM8796703",
+    "title": "nor_128_73"
+   },
+   {
+    "accession": "GSM8796659",
+    "title": "TLSC_4"
+   },
+   {
+    "accession": "GSM8796679",
+    "title": "S4ST"
+   },
+   {
+    "accession": "GSM8796699",
+    "title": "nor_123_73"
+   },
+   {
+    "accession": "GSM8796662",
+    "title": "H1TLSC"
+   },
+   {
+    "accession": "GSM8796682",
+    "title": "hyp_117_DP"
+   },
+   {
+    "accession": "GSM8796702",
+    "title": "nor_125_DP"
+   },
+   {
+    "accession": "GSM8796668",
+    "title": "H3TLSC"
+   },
+   {
+    "accession": "GSM8796688",
+    "title": "hyp_122_DP"
+   },
+   {
+    "accession": "GSM8796691",
+    "title": "hyp_126_73"
+   },
+   {
+    "accession": "GSM8796671",
+    "title": "S1TLSC"
+   },
+   {
+    "accession": "GSM8796648",
+    "title": "73T_1"
+   },
+   {
+    "accession": "GSM8796685",
+    "title": "hyp_119_73"
+   },
+   {
+    "accession": "GSM8796665",
+    "title": "H2TLSC"
+   },
+   {
+    "accession": "GSM8796704",
+    "title": "nor_128_DP"
+   },
+   {
+    "accession": "GSM8796687",
+    "title": "hyp_122_73"
+   },
+   {
+    "accession": "GSM8796664",
+    "title": "H2ST"
+   },
+   {
+    "accession": "GSM8796667",
+    "title": "H3ST"
+   },
+   {
+    "accession": "GSM8796650",
+    "title": "73T_3"
+   },
+   {
+    "accession": "GSM8796696",
+    "title": "nor_120_DP"
+   },
+   {
+    "accession": "GSM8796684",
+    "title": "hyp_118_DP"
+   },
+   {
+    "accession": "GSM8796670",
+    "title": "S1ST"
+   },
+   {
+    "accession": "GSM8796690",
+    "title": "hyp_124_DP"
+   },
+   {
+    "accession": "GSM8796653",
+    "title": "ST_2"
+   },
+   {
+    "accession": "GSM8796673",
+    "title": "S2ST"
+   },
+   {
+    "accession": "GSM8796676",
+    "title": "S3ST"
+   },
+   {
+    "accession": "GSM8796693",
+    "title": "hyp_127_73"
+   },
+   {
+    "accession": "GSM8796656",
+    "title": "TLSC_1"
+   }
+  ],
+  "relations": [],
+  "extrelations": [],
+  "n_samples": 57,
+  "seriestitle": "",
+  "platformtitle": "",
+  "platformtaxa": "",
+  "samplestaxa": "",
+  "pubmedids": [],
+  "projects": [],
+  "ftplink": "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE289nnn/GSE289694/",
+  "geo2r": "no",
+  "bioproject": "PRJNA1224198"
+ }
+}

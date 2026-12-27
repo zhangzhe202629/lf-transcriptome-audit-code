@@ -1,0 +1,147 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  python:
+    name: Python tests, rebuild and audit (ubuntu, py3.13)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install exact Python environment
+        run: python -m pip install -r environment/requirements.lock.txt
+      - name: Check Python packages (step 00a)
+        run: python scripts/00_check_environment.py --python-only
+      - name: Byte-compile all scripts
+        run: python -m compileall -q scripts tests
+      - name: Verify shipped inputs (size + SHA-256, step 00b --shipped)
+        run: python scripts/00b_download_inputs.py --shipped
+      - name: Derived-input rebuild checks (step 00d; probe ids byte-identical)
+        run: python scripts/00d_rebuild_derived.py
+      - name: Unit tests (tests/test_package.py, 13 tests)
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild clean DOCX and run semantic audit (steps 07 + 10)
+        run: |
+          python scripts/07_build_manuscript_docx.py
+          python scripts/10_number_audit.py
+      - name: Upload audit CSVs and DOCX
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-outputs-ubuntu
+          path: |
+            work/Number_audit_v6.csv
+            work/Number_audit_tables.csv
+            work/Number_audit_source_data.csv
+            dist/LF_transcriptome_audit_v6.docx
+
+  windows:
+    name: Windows (tests, DOCX/audit rebuild, renv.lock restore)
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install exact Python environment
+        run: python -m pip install -r environment/requirements.lock.txt
+      - name: Check Python packages (step 00a)
+        run: python scripts/00_check_environment.py --python-only
+      - name: Byte-compile all scripts
+        run: python -m compileall -q scripts tests
+      - name: Verify shipped inputs (size + SHA-256, step 00b --shipped)
+        run: python scripts/00b_download_inputs.py --shipped
+      - name: Derived-input rebuild checks (step 00d)
+        run: python scripts/00d_rebuild_derived.py
+      - name: Unit tests (tests/test_package.py, 13 tests)
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild clean DOCX and run semantic audit (steps 07 + 10)
+        run: |
+          python scripts/07_build_manuscript_docx.py
+          python scripts/10_number_audit.py
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.2.3"
+      - name: Install renv 1.0.7
+        run: Rscript -e "install.packages('renv', repos = 'https://cloud.r-project.org'); stopifnot(packageVersion('renv') == '1.0.7')"
+      - name: Restore environment/renv.lock into an empty library and verify 54 versions
+        run: Rscript environment/validate_renv_lock.R environment/renv.lock
+      - name: Upload Windows audit outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-outputs-windows
+          path: |
+            work/Number_audit_v6.csv
+            work/Number_audit_tables.csv
+            work/Number_audit_source_data.csv
+            dist/LF_transcriptome_audit_v6.docx
+
+  renv-lock:
+    name: Clean-library restore of environment/renv.lock (ubuntu, R 4.2.3)
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.2.3"
+          use-public-rspm: true
+      - name: Install renv 1.0.7
+        run: Rscript -e 'install.packages("renv", repos = "https://cloud.r-project.org"); stopifnot(packageVersion("renv") == "1.0.7")'
+      - name: Restore renv.lock into an empty library and verify every recorded version
+        env:
+          RENV_REPOS_CRAN: https://packagemanager.posit.co/cran/latest
+        run: Rscript environment/validate_renv_lock.R environment/renv.lock
+
+  r-full:
+    name: Full pipeline from raw GEO download, renv.lock environment (ubuntu, R 4.2.3 + py3.13)
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.2.3"
+          use-public-rspm: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install system libraries needed to build Bioconductor sources
+        run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev libpng-dev libtiff5-dev libjpeg-dev gfortran
+      - name: Install renv 1.0.7
+        run: Rscript -e 'install.packages("renv", repos = "https://cloud.r-project.org"); stopifnot(packageVersion("renv") == "1.0.7")'
+      - name: Restore environment/renv.lock into .renv/lib (no conda packages used)
+        env:
+          RENV_REPOS_CRAN: https://packagemanager.posit.co/cran/latest
+        run: |
+          Rscript environment/restore_renv_lock.R environment/renv.lock .renv/lib
+          echo "R_LIBS_USER=${GITHUB_WORKSPACE}/.renv/lib" >> "$GITHUB_ENV"
+      - name: Install exact Python environment
+        run: python -m pip install -r environment/requirements.lock.txt
+      - name: Confirm the restored renv library is active
+        run: Rscript -e 'lp <- normalizePath(.libPaths()); want <- normalizePath(Sys.getenv("R_LIBS_USER")); cat(.libPaths(), sep = "\n"); stopifnot(want %in% lp, packageVersion("limma") == "3.54.2", packageVersion("fgsea") == "1.24.0", packageVersion("msigdbr") == "7.5.1")'
+      - name: Check R and Python packages (step 00a)
+        run: python scripts/00_check_environment.py
+      - name: Download 11 raw GEO files (SHA-256 verified) and run the complete pipeline
+        run: |
+          export PYTHON="$(python -c 'import sys; print(sys.executable)')"
+          Rscript run_all.R --download
+      - name: Upload figures, audit CSVs and clean DOCX
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r-full-outputs
+          path: |
+            work/Number_audit_v6.csv
+            work/Number_audit_tables.csv
+            work/Number_audit_source_data.csv
+            work/figs/Figure*.png
+            dist/LF_transcriptome_audit_v6.docx
+            work/run_all.log

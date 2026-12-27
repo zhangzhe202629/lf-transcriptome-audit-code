@@ -1,0 +1,14 @@
+﻿step,detail
+input,"gene-level FPKM per library, summed from the deposited exon-level table per gene_id (GSM8453278-GSM8453283; T01-T06); no re-quantification from reads"
+file formats,"T01, T03, T04, T05: UTF-16LE tab-delimited text with .xls extension (complete exon tables, 229,225 rows, 61,089 genes); T02, T06: BIFF8 binary .xls truncated at 65,536 rows (65,535 data rows; 17,494 genes)"
+gene identifier,Ensembl gene ID in the deposited table; symbol from the deposited annotation; symbols converted to dates by Excel (15 cases) recovered; unannotated kept as gene ID
+matrix construction,union of gene IDs across the six libraries; a gene absent from a library scored as 0 (FPKM)
+expression filter,"FPKM >= 0.1 in at least 2 of the 4 complete libraries (T01, T03, T04, T05) -> 24,910 gene IDs"
+symbol collapse,"one row per symbol, keeping the gene ID with the highest mean FPKM in the passing libraries (1,582 duplicated symbols dropped)"
+genes in matrix,"23,328"
+transformation,log2(FPKM + 1)
+between-array normalisation,none (deposited FPKM used as provided)
+model,"limma lmFit(~ group), eBayes, BH; 3v3 = T01,T02,T03 vs T04,T05,T06; 2v2 = T01,T03 vs T04,T05"
+within-model filter,"rowSums(FPKM >= 0.1) >= 2 within the model libraries; all 23,328 genes pass in both models because both use only complete libraries"
+"why 23,328 despite 17,494 genes in T02/T06",T02 and T06 are truncated; missing genes are filled with 0 for those libraries but the >= 0.1 in >= 2 complete libraries rule is met through the four complete libraries
+result,no gene at q < 0.05 in either model (min q 0.999993 and 0.388)

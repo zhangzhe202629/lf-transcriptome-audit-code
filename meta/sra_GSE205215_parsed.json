@@ -1,0 +1,151 @@
+[
+ {
+  "exp": "SRX15447689",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: ISC level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392926",
+  "spots": "2275817",
+  "bases": "343748459",
+  "sample_title": "ISC3",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447688",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: ISC level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392927",
+  "spots": "2053127",
+  "bases": "310148328",
+  "sample_title": "ISC2",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447687",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: ISC level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392928",
+  "spots": "1986138",
+  "bases": "300000473",
+  "sample_title": "ISC1",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447686",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Fused level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392929",
+  "spots": "2491798",
+  "bases": "376170296",
+  "sample_title": "Fused3",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447685",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Fused level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392930",
+  "spots": "2248544",
+  "bases": "339558588",
+  "sample_title": "Fused2",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447684",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Fused level",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392931",
+  "spots": "1756112",
+  "bases": "265163068",
+  "sample_title": "Fused1",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447683",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Sham operation",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392932",
+  "spots": "2468450",
+  "bases": "372795509",
+  "sample_title": "Control3",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447682",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Sham operation",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "age": "70 weeks old",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392933",
+  "spots": "2698227",
+  "bases": "407553764",
+  "sample_title": "Control2",
+  "desc": ""
+ },
+ {
+  "exp": "SRX15447681",
+  "title": "RNA-Seq of ligamentum flavum of oryctolagus cuniculus: Sham operation",
+  "attrs": {
+   "strain": "New Zealand white rabbit",
+   "isolate": "missing",
+   "breed": "missing",
+   "cultivar": "missing",
+   "ecotype": "missing",
+   "age": "70 weeks old",
+   "dev_stage": "missing",
+   "sex": "male",
+   "tissue": "Ligamentum flavum",
+   "BioSampleModel": "Model organism or animal"
+  },
+  "run": "SRR19392934",
+  "spots": "2387310",
+  "bases": "360526814",
+  "sample_title": "Cotrol1",
+  "desc": ""
+ }
+]

@@ -1,0 +1,8 @@
+﻿quantity,value,source
+partitions enumerated (unordered),35,Table_S4c
+labelled partitions (identical to unordered pairs),70,Methods 2.4
+partitions with 0 genes at q<0.05,33,Table_S4c
+partitions with 1 gene at q<0.05,1,Table_S4c
+observed partition genes at q<0.05,527,Table_S4c
+genes reaching the minimum raw partition probability 1/35,250,Table_S4d
+genes in universe,16616,Table_S3

@@ -1,0 +1,17 @@
+{
+  "title": "lf-transcriptome-audit: donor-aware audit of public ligamentum flavum transcriptomes (GSE113212)",
+  "description": "Analysis code, frozen rules, derived tables and figure source data that reproduce every number of the manuscript 'Public ligamentum flavum transcriptomes re-examined: a donor-aware audit of age, diagnosis and sensitivity to donor removal in GSE113212' from public GEO files (GSE113212, GSE205215, GSE274589, GSE206560 and the other series listed in Table S1).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {"name": "Zhang, Zhezhe"},
+    {"name": "Wu, Shaoni"},
+    {"name": "Bao, Haiyang"},
+    {"name": "Zhang, Yuanhao"},
+    {"name": "Niu, Haonan"},
+    {"name": "Gao, Songsen"}
+  ],
+  "keywords": ["ligamentum flavum", "lumbar spinal stenosis", "transcriptome", "reproducibility", "donor-level confounding"],
+  "related_identifiers": []
+}

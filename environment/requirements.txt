@@ -1,0 +1,13 @@
+# Python packages actually imported by the scripts in ../scripts/
+# Tested with Python 3.13.16 (Windows x64) and the versions in the comments.
+# Install:  python -m pip install -r environment/requirements.txt
+python-docx>=1.0        # 1.2.0  - 07_build_manuscript_docx.py, 08b_build_supplementary_methods.py, 10_number_audit.py
+pandas>=1.5             # 3.1.2  - 08_build_supplementary_package.py, 08b_build_supplementary_methods.py, 10_number_audit.py
+openpyxl>=3.0           # 3.1.5  - 08_build_supplementary_package.py (reads/writes .xlsx tables)
+xlrd>=2.0               # 2.0.1  - 04_gse274589_qc.py (legacy BIFF8 .xls exon tables)
+lxml>=4.9               # 6.2.1  - required by python-docx
+# Optional: a current CA bundle helps scripts/dl_any.py behind TLS-inspecting proxies.
+# certifi>=2023.7
+#
+# Standard library only for everything else (csv, json, gzip, tarfile, urllib, ssl, hashlib, ...).
+# numpy is pulled in automatically by pandas; no script imports numpy directly.
